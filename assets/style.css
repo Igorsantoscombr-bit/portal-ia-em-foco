@@ -586,3 +586,13 @@ main,section,aside,footer,.ticker,.manchete{position:relative;z-index:1}
 /* Banner vivo em vídeo no hero */
 .hero-video{width:100%;height:100%;object-fit:cover;object-position:74% 38%;opacity:.82;display:block}
 @media (prefers-reduced-motion:reduce){.hero-video{display:none}.hero-fundo{background:url(img/hero-banner-poster.jpg) center/cover no-repeat}}
+
+/* correção mobile 2026-12-20: título legível, robô/globo visíveis, sem corte */
+html,body{overflow-x:hidden}
+.hero h1{color:#fff}
+@media(max-width:900px){
+ .hero-fundo img,.hero-video{object-position:72% 30%;opacity:.9}
+ .hero-fundo::after{background:linear-gradient(180deg,rgba(2,8,23,.55),rgba(2,8,23,.78) 62%,rgba(2,8,23,.95))}
+ .hero-in{padding:38px 18px 40px}
+ .hero h1{font-size:2.15rem}
+}
