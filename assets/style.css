@@ -606,3 +606,9 @@ html,body{overflow-x:hidden}
  .hero{min-height:620px}
  .hero-in{padding-top:150px}
 }
+
+/* correção 3: robô/globo sempre visível no hero */
+.hero-fundo{background:url(img/hero-banner-poster.jpg) 68% 22%/cover no-repeat}
+.hero-video{position:absolute;inset:0;z-index:1}
+.hero-fundo::after{z-index:2;pointer-events:none}
+.hero-in,.hero-aneis,.hero-grade{position:relative;z-index:3}
