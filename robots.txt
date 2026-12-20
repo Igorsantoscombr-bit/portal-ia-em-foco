@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portaliaemfoco.com.br/sitemap.xml
