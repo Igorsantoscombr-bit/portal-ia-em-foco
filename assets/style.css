@@ -612,3 +612,7 @@ html,body{overflow-x:hidden}
 .hero-video{position:absolute;inset:0;z-index:1}
 .hero-fundo::after{z-index:2;pointer-events:none}
 .hero-in,.hero-aneis,.hero-grade{position:relative;z-index:3}
+
+/* correção 4: poster visível, vídeo não cobre no mobile */
+.hero-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 22%;z-index:0}
+@media(max-width:900px){.hero-video{display:none!important}}
