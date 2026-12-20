@@ -627,3 +627,7 @@ html,body{overflow-x:hidden}
 html,body{overflow-x:hidden!important}
 .hero-in{margin:0 auto;box-sizing:border-box;transform:none!important}
 .hero-in>div:first-child{transform:none!important}
+
+/* correção 11: ordem igual à prévia — carrossel primeiro, título depois */
+.hero-in{display:flex!important;flex-direction:column}
+.hero-banners{order:-1;width:100%}
