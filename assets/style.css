@@ -622,3 +622,8 @@ html,body{overflow-x:hidden}
 .hero-poster{z-index:1!important;opacity:1!important;display:block!important;visibility:visible!important;filter:none!important}
 .hero-fundo::after{z-index:2;background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(2,8,23,.85) 100%)!important}
 .hero-in{z-index:4}
+
+/* correção 10: sem corte à esquerda */
+html,body{overflow-x:hidden!important}
+.hero-in{margin:0 auto;box-sizing:border-box;transform:none!important}
+.hero-in>div:first-child{transform:none!important}
