@@ -584,40 +584,5 @@ main,section,aside,footer,.ticker,.manchete{position:relative;z-index:1}
 }
 
 /* Banner vivo em vídeo no hero */
-.hero-video{width:100%;height:100%;object-fit:cover;object-position:center center;opacity:.82;display:block}
+.hero-video{width:100%;height:100%;object-fit:cover;object-position:74% 38%;opacity:.82;display:block}
 @media (prefers-reduced-motion:reduce){.hero-video{display:none}.hero-fundo{background:url(img/hero-banner-poster.jpg) center/cover no-repeat}}
-
-/* ---------- prévia 2026-12-19: logo protagonista + metálico futurista + vídeo sem distorção ---------- */
-/* Topo metálico compatível com a logo (prata/cromo + azul elétrico) */
-.topo{background:linear-gradient(180deg,#0a1e42 0%,#04122e 55%,#020817 100%);border-bottom:2px solid transparent;border-image:linear-gradient(90deg,transparent,#7e8aa3 18%,#e8eef7 38%,#00d4ff 55%,#007bff 72%,transparent) 1;box-shadow:0 10px 34px rgba(0,0,0,.55),0 1px 0 rgba(0,212,255,.35),inset 0 1px 0 rgba(255,255,255,.14)}
-.topo-in{padding-top:12px;padding-bottom:12px;gap:30px}
-.logo{flex:none;padding:6px 10px;border-radius:16px;background:radial-gradient(120% 140% at 30% 0%,rgba(0,212,255,.16),rgba(2,8,23,.25) 60%);border:1px solid rgba(192,197,206,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 26px rgba(0,0,0,.45),0 0 22px rgba(0,123,255,.22)}
-.logo-img{height:128px;width:auto;max-width:min(340px,52vw);object-fit:contain;border-radius:12px;filter:contrast(1.08) brightness(1.1) drop-shadow(0 6px 18px rgba(0,212,255,.4))}
-.logo-rodape .logo-img{height:128px}
-.menu{background:linear-gradient(180deg,rgba(13,35,80,.55),rgba(2,8,23,.35));border-top:1px solid rgba(192,197,206,.2)}
-.menu a{font-weight:750;letter-spacing:.01em}
-.menu a.ativo{color:#fff;border-bottom-color:var(--ciano);text-shadow:0 0 14px rgba(0,212,255,.8)}
-/* Vídeo: proporção original preservada (cover = recorte, nunca estica) */
-.hero{min-height:560px}
-.hero-fundo{overflow:hidden;background:#020817}
-.hero-video{position:absolute;top:0;right:0;width:min(68%,980px);height:100%;object-fit:cover;object-position:center center;opacity:.92}
-.hero-fundo::after{background:linear-gradient(90deg,#020817 0%,rgba(2,8,23,.94) 30%,rgba(2,8,23,.55) 52%,rgba(2,8,23,.08) 78%),linear-gradient(0deg,var(--bg),transparent 40%),linear-gradient(180deg,rgba(2,8,23,.35),transparent 30%)}
-.hero h1 .grad{background:linear-gradient(180deg,#fff 8%,#d7dee9 38%,#8fa0b8 55%,#e8eef7 72%,#00d4ff 105%);-webkit-background-clip:text;background-clip:text}
-.sec-cab h2{background:linear-gradient(180deg,#fff,#c0c5ce 60%,#7e8aa3);-webkit-background-clip:text;background-clip:text;color:transparent}
-.card,.painel,.hero-card{border:1px solid rgba(192,197,206,.3);box-shadow:0 14px 36px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14)}
-.btn-primario{background:linear-gradient(180deg,#4dc3ff,#007bff 55%,#0057c2);box-shadow:0 10px 28px rgba(0,123,255,.45),inset 0 1px 0 rgba(255,255,255,.55)}
-@media (max-width:900px){
- .logo-img{height:96px;max-width:46vw}
- .hero{min-height:0}
- .hero-video{width:100%;opacity:.5;object-position:center 30%}
-}
-@media (max-width:640px){
- .topo-in{gap:10px;padding-top:10px;padding-bottom:10px}
- .logo{padding:4px 6px}
- .logo-img{height:78px;max-width:52vw}
- .logo-rodape .logo-img{height:96px}
- .busca input{width:110px;padding:8px 10px}
- .hero-video{object-position:center 22%}
-}
-.anuncio-real{border-style:solid;background:linear-gradient(150deg,rgba(10,38,92,.92),rgba(4,16,42,.94));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 12px 30px rgba(0,0,0,.4)}
-.anuncio-real strong{font-size:1.2rem;color:#fff}
