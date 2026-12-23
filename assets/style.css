@@ -631,3 +631,16 @@ html,body{overflow-x:hidden!important}
 /* correção 11: ordem igual à prévia — carrossel primeiro, título depois */
 .hero-in{display:flex!important;flex-direction:column}
 .hero-banners{order:-1;width:100%}
+
+/* ===== v2 2026-12-23: logo integrada ao topo/banner (prévia aprovada Igor) =====
+   Fundo contínuo azul-marinho com a própria marca escurecida; logo sem caixa,
+   bordas fundidas por máscara; menu colado abaixo. Não remover: é a correção
+   do logo isolado. Rollback = backup-antes/style.css */
+.topo{background:radial-gradient(720px 220px at 12% 50%,rgba(0,140,255,.28),transparent 62%),linear-gradient(90deg,#020817,#04142e 55%,#020817);border-bottom:3px solid #00aaff}
+.topo-in{padding-top:4px;padding-bottom:4px}
+.topo .logo-img{height:104px;border-radius:0;mix-blend-mode:screen;filter:contrast(1.08) brightness(1.12);
+ -webkit-mask-image:linear-gradient(90deg,#000 76%,transparent),linear-gradient(180deg,#000 80%,transparent);
+ -webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,#000 76%,transparent),linear-gradient(180deg,#000 80%,transparent);mask-composite:intersect}
+.menu{background:rgba(3,10,24,.96)}
+@media(max-width:900px){.topo .logo-img{height:78px}}
+@media(max-width:640px){.topo .logo-img{height:64px}.topo{background-size:auto 300%}}
